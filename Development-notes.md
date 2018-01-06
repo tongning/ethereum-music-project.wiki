@@ -1,0 +1,1 @@
+[Realtime Solidity Browser Compiler](https://ethereum.github.io/browser-solidity/#optimize=false&version=soljson-v0.4.19+commit.c4cbbb05.js) is a good web-based IDE for this project.
